@@ -4,7 +4,8 @@ The repository should earn trust by being useful, reproducible, and open to corr
 
 ## Now: make contributions easy and evidence-led
 
-- [ ] Enable GitHub Discussions for questions and topic proposals.
+- [x] Enable GitHub Discussions for questions and topic proposals.
+- [x] Open a weekly editorial review issue to turn daily signals into verified knowledge.
 - [ ] Start a recurring “one task, several agents” evaluation using a small, public, reproducible task set; Tooler's opt-in AI Factory pilot is a possible case study, not presumed proof.
 - [ ] Publish a short weekly brief with only high-signal items; retain the daily feed collection as an inbox.
 - [ ] Ask contributors to report corrections, outdated links, and missing perspectives.

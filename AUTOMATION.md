@@ -2,6 +2,8 @@
 
 The repository includes an optional GitHub Actions workflow that runs once a day, reads RSS/Atom feeds in `config/feeds.json` (including selected coding-agent release feeds), and opens a dated Markdown **draft** containing titles, excerpts, source links, and dates. It deliberately does not ask an LLM to invent a finished news summary.
 
+A second workflow opens a weekly editorial issue on Monday at 09:00 UTC. It collects links to the previous week's daily files and provides a human curation checklist; it never auto-publishes a roundup. See [`EDITORIAL_PROCESS.md`](EDITORIAL_PROCESS.md).
+
 ## Enable it
 
 1. Push this repository to GitHub.

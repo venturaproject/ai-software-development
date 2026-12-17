@@ -6,6 +6,8 @@ This repository aims to be a trustworthy, practical English-language guide to AI
 
 The scheduled GitHub Actions workflow creates a reviewable RSS draft under `daily/`. See [`AUTOMATION.md`](AUTOMATION.md) for setup and limitations. It does not replace source verification or editorial review.
 
+The weekly review workflow opens one editorial issue for the previous week's material. Follow [`EDITORIAL_PROCESS.md`](EDITORIAL_PROCESS.md) to verify, prioritize, and promote durable knowledge. GitHub Discussions is available for questions and topic proposals.
+
 ## Add a daily brief
 
 1. Copy [`templates/daily-brief.md`](templates/daily-brief.md) to `daily/YYYY-MM-DD.md`.
