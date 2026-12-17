@@ -17,6 +17,7 @@ This is a set of **discovery links**, not a claim that every tool is the latest 
 
 | Project | Starting point | What to investigate |
 |---|---|---|
+| Tooler | [Repository](https://github.com/venturaproject/tooler) | First-party case study in this guide: inspect the opt-in AI Factory pilot, explicit human gates, adapters, and stated safety limitations. This project is maintained by the field-guide owner; not an independent recommendation. |
 | OpenCode | [Repository](https://github.com/anomalyco/opencode) | Agent clients, providers, permissions, tools, and configuration. |
 | OpenAI Codex CLI | [Repository](https://github.com/openai/codex) | Local coding-agent workflow, sandboxing, approvals, and release notes. |
 | Gemini CLI | [Repository](https://github.com/google-gemini/gemini-cli) | Terminal agent capabilities, extensions, policy, and model support. |

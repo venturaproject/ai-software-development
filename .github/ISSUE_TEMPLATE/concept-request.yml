@@ -1,0 +1,27 @@
+name: Request or improve a concept
+description: Suggest an explanation, example, or correction to the field guide.
+title: "[Concept] "
+body:
+  - type: input
+    id: concept
+    attributes:
+      label: Concept or page
+      placeholder: e.g. repository mapping, agent sandboxing
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What should readers understand or be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Suggested references
+      description: Link primary documentation, research, or a practical example.
+  - type: textarea
+    id: context
+    attributes:
+      label: Example or correction
+      description: Add a concrete software-development example or explain what is outdated.

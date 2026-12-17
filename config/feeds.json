@@ -55,5 +55,12 @@
     "topics": ["coding agents"],
     "match_all": true,
     "max_items": 1
+  },
+  {
+    "name": "Tooler releases (first-party project; disclosed)",
+    "url": "https://github.com/venturaproject/tooler/releases.atom",
+    "topics": ["AI software factory", "developer tooling"],
+    "match_all": true,
+    "max_items": 1
   }
 ]

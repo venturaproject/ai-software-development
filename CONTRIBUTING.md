@@ -28,3 +28,7 @@ The scheduled GitHub Actions workflow creates a reviewable RSS draft under `dail
 
 - Daily notes: `daily/YYYY-MM-DD.md`
 - Concept notes: descriptive lowercase filenames, with hyphens
+
+## Experiments and community proposals
+
+Use the [experiment report template](templates/experiment-report.md) for comparisons. Please propose evaluation questions via GitHub Issues before investing in a large benchmark. Source, experiment, and concept issue forms are available in the repository. Contributions should disclose affiliations or sponsorships that could affect interpretation.

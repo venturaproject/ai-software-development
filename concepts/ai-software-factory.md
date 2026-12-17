@@ -38,6 +38,10 @@ Start with one bounded workflow, such as generating tests for a well-understood 
 
 [Agent harness](agent-harness.md) · [Coding agents](coding-agents.md) · [Evals and observability](evals-and-observability.md) · [Human-in-the-loop](human-in-the-loop.md) · [Agentic SDLC](agentic-sdlc.md)
 
+## Concrete example
+
+[Tooler's AI Factory pilot](../case-studies/tooler-ai-factory.md) documents a human-supervised, gated GitHub issue-to-reviewed-PR workflow. It is an example of a bounded workflow pattern, not independent evidence that a software factory improves delivery outcomes.
+
 ## Further reading
 
 - [DORA research](https://dora.dev/research/) — software delivery and organizational performance.

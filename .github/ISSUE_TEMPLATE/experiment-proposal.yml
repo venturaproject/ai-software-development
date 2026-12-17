@@ -1,0 +1,41 @@
+name: Propose a reproducible experiment
+description: Suggest a practical evaluation of AI-assisted software development.
+title: "[Experiment] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a narrow, permission-safe task. We compare workflows, not marketing claims, and publish limitations.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What practical question should the experiment answer?
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Task and acceptance criteria
+      description: Describe a realistic task and how success can be checked.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Configurations to compare
+      description: Models, harnesses, tools, and what should be held constant.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Data permission and safety
+      description: Confirm the task/data can be shared and explain sandboxing or secret protections.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Metrics and limitations
+      description: Include correctness, regressions, review effort, latency, cost, and likely caveats.

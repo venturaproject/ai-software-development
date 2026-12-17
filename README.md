@@ -14,6 +14,7 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 
 - [Latest daily brief](daily/2026-12-17.md)
 - [Concepts](concepts/README.md)
+- [Case studies](case-studies/README.md)
 - [Technology radar](RADAR.md)
 - [Evaluation framework](EVALUATION.md)
 - [Learning paths](LEARNING_PATHS.md)
@@ -21,6 +22,8 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 - [Coding-agent benchmarks](BENCHMARKS.md)
 - [Videos and talks](VIDEOS.md)
 - [Discovery sources](DISCOVERY.md)
+- [Community roadmap](ROADMAP.md)
+- [Reproducible experiments](experiments/README.md)
 - [Sources and reading list](SOURCES.md)
 - [Daily brief template](templates/daily-brief.md)
 - [Automation setup](AUTOMATION.md)

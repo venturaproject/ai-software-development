@@ -1,0 +1,45 @@
+name: Suggest a source or news item
+description: Propose a source or development worth tracking.
+title: "[Source] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share useful leads. Community posts are welcome as discovery links, but important claims need a primary source.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Prefer the original announcement, documentation, release, paper, or repository.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Publication date
+      placeholder: YYYY-MM-DD
+  - type: dropdown
+    id: source-type
+    attributes:
+      label: Source type
+      options:
+        - Primary announcement or documentation
+        - Research paper or benchmark
+        - Independent reporting or analysis
+        - Community discussion / discovery lead
+        - Video or talk
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Why is this useful to software developers?
+      placeholder: Explain the practical relevance, not only why it is interesting.
+    validations:
+      required: true
+  - type: textarea
+    id: caveats
+    attributes:
+      label: Claims to verify or caveats
+      description: Note benchmarks, availability, conflicts, or claims that need checking.
