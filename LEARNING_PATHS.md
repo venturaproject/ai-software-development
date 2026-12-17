@@ -2,11 +2,12 @@
 
 ## 1. Start using a coding agent safely
 
-1. Read [Coding agents](concepts/coding-agents.md).
-2. Set repository instructions and understand the [agent harness](concepts/agent-harness.md).
-3. Start with a bounded task and use [human review](concepts/human-in-the-loop.md).
-4. Add [AI-assisted testing](concepts/ai-assisted-testing.md) and measure the result.
-5. Review [agent security](concepts/agent-security.md) before granting tools or data access.
+1. Start with [Foundations](FOUNDATIONS.md) and the [decision guide](DECISION_GUIDE.md).
+2. Read [Coding agents](concepts/coding-agents.md).
+3. Set repository instructions and understand the [agent harness](concepts/agent-harness.md).
+4. Start with a bounded task and use [human review](concepts/human-in-the-loop.md).
+5. Add [AI-assisted testing](concepts/ai-assisted-testing.md) and measure the result.
+6. Review [failure modes](FAILURE_MODES.md) and [agent security](concepts/agent-security.md) before granting tools or data access.
 
 ## 2. Build an agentic feature
 
@@ -18,7 +19,7 @@
 
 ## 3. Introduce an AI software factory
 
-1. Map the current delivery workflow and baseline outcomes.
+1. Read the [team adoption guide](TEAM_ADOPTION.md), then map the current delivery workflow and baseline outcomes.
 2. Pick a constrained use case with measurable acceptance criteria.
 3. Define security boundaries, ownership, approval gates, and rollback.
 4. Pilot and compare quality, lead time, review burden, and cost.
