@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Collect RSS/Atom entries into a reviewable daily Markdown draft."""
 
 import argparse

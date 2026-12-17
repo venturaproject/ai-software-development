@@ -2,6 +2,10 @@
 
 This repository aims to be a trustworthy, practical English-language guide to AI in software development.
 
+## Licensing contributions
+
+By submitting a contribution, you confirm that you have the right to contribute it and agree that it will be available under the applicable project license: CC BY 4.0 for documentation/artwork or MIT for software in `scripts/` and `.github/workflows/`, unless you clearly identify different terms and they are accepted before merging. Do not submit copied material without permission and attribution.
+
 Pull requests run a local-link and feed-configuration check. The link check intentionally does not crawl external websites; external sources should be checked during editorial review because availability and anti-bot rules can produce false alarms.
 
 ## Automated collection

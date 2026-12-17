@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Open one weekly editorial issue from the previous week's collected briefs."""
 
 import argparse

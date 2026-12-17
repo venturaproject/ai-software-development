@@ -38,6 +38,10 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 - [Automation setup](AUTOMATION.md)
 - [How to contribute](CONTRIBUTING.md)
 
+## Licensing
+
+Original documentation and artwork are **CC BY 4.0**; scripts and GitHub workflow software are **MIT**. See [LICENSE](LICENSE), [documentation terms](LICENSE-DOCS.md), and [code terms](LICENSE-CODE). Linked third-party material is not relicensed by this project.
+
 ## What goes in a daily brief?
 
 Each dated entry can cover:

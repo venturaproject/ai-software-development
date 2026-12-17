@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Check relative Markdown and HTML links without making network requests."""
 
 import re
