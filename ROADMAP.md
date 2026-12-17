@@ -8,6 +8,7 @@ The repository should earn trust by being useful, reproducible, and open to corr
 - [x] Open a weekly editorial review issue to turn daily signals into verified knowledge.
 - [x] Add foundational glossary, decision guidance, failure modes, team adoption guide, and a transparent model/harness matrix.
 - [x] Add daily “ready to delegate / ready to integrate” engineering checklists.
+- [x] Keep the daily entry point current and check local documentation links in CI.
 - [ ] Start a recurring “one task, several agents” evaluation using a small, public, reproducible task set; Tooler's opt-in AI Factory pilot is a possible case study, not presumed proof.
 - [ ] Publish a short weekly brief with only high-signal items; retain the daily feed collection as an inbox.
 - [ ] Ask contributors to report corrections, outdated links, and missing perspectives.

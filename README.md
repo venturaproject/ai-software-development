@@ -12,7 +12,7 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 
 ## Start here
 
-- [Latest daily brief](daily/2026-12-17.md)
+- [Daily briefs and collection archive](daily/README.md)
 - [Concepts](concepts/README.md)
 - [Case studies](case-studies/README.md)
 - [Editorial process](EDITORIAL_PROCESS.md)

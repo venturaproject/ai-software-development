@@ -2,6 +2,8 @@
 
 This repository aims to be a trustworthy, practical English-language guide to AI in software development.
 
+Pull requests run a local-link and feed-configuration check. The link check intentionally does not crawl external websites; external sources should be checked during editorial review because availability and anti-bot rules can produce false alarms.
+
 ## Automated collection
 
 The scheduled GitHub Actions workflow creates a reviewable RSS draft under `daily/`. See [`AUTOMATION.md`](AUTOMATION.md) for setup and limitations. It does not replace source verification or editorial review.
