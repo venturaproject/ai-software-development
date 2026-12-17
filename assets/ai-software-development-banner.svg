@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">AI-assisted software development</title>
+  <desc id="desc">An editorial illustration of a human guiding connected AI agents through a software development workflow.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b31"/>
+      <stop offset=".58" stop-color="#172946"/>
+      <stop offset="1" stop-color="#202b45"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#59e1e8"/>
+      <stop offset="1" stop-color="#7197ff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ab3d2" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="460" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="460" rx="28" fill="url(#grid)"/>
+  <circle cx="1300" cy="210" r="220" fill="#4262a0" opacity=".12"/>
+  <circle cx="1510" cy="420" r="210" fill="#ed826f" opacity=".08"/>
+
+  <!-- Workflow connections -->
+  <g fill="none" stroke="#67dce4" stroke-opacity=".46" stroke-width="2">
+    <path d="M1035 231h82l45-78h82"/>
+    <path d="M1117 231l45 78h82"/>
+    <path d="M1244 153h105l44 46"/>
+    <path d="M1244 309h105l44-46"/>
+    <path d="M1380 199h94v64h-94"/>
+    <path d="M1117 231h-44v-102"/>
+  </g>
+  <g fill="#182a44" stroke="#62dce5" stroke-width="2">
+    <rect x="1144" y="126" width="96" height="54" rx="13"/>
+    <rect x="1144" y="282" width="96" height="54" rx="13"/>
+    <rect x="1335" y="174" width="94" height="50" rx="13"/>
+    <rect x="1335" y="238" width="94" height="50" rx="13"/>
+  </g>
+  <g fill="#67dce4">
+    <circle cx="1163" cy="146" r="4"/><circle cx="1176" cy="146" r="4"/><circle cx="1189" cy="146" r="4"/>
+    <circle cx="1163" cy="302" r="4"/><circle cx="1176" cy="302" r="4"/><circle cx="1189" cy="302" r="4"/>
+  </g>
+  <g stroke="#dbeaf2" stroke-opacity=".75" stroke-width="3" stroke-linecap="round">
+    <path d="M1162 160h56M1162 168h34"/>
+    <path d="M1162 316h56M1162 324h42"/>
+    <path d="M1353 193h50M1353 201h34"/>
+    <path d="M1353 257h50M1353 265h34"/>
+  </g>
+
+  <!-- Central human-guided agent hub -->
+  <circle cx="1073" cy="231" r="52" fill="#48cad7" opacity=".12" filter="url(#softGlow)"/>
+  <circle cx="1073" cy="231" r="35" fill="#182a44" stroke="url(#glow)" stroke-width="3"/>
+  <path d="M1058 236c8-18 25-18 33 0M1063 215a10 10 0 1 0 20 0" fill="none" stroke="#f4b39b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="1035" cy="231" r="5" fill="#f3a38c"/>
+  <circle cx="1117" cy="231" r="5" fill="#62dce5"/>
+
+  <!-- Terminal panel -->
+  <g transform="translate(1455 132)">
+    <rect width="104" height="98" rx="14" fill="#111c30" stroke="#f29a83" stroke-opacity=".72" stroke-width="2"/>
+    <circle cx="17" cy="17" r="4" fill="#f29a83"/>
+    <circle cx="30" cy="17" r="4" fill="#eacb7b"/>
+    <path d="m18 43 12 9-12 9m23 0h25m-48 18h54" fill="none" stroke="#f4b39b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(1480 262)">
+    <rect width="62" height="62" rx="15" fill="#13243a" stroke="#75a4ff" stroke-width="2"/>
+    <path d="m18 31 9 9 18-21" fill="none" stroke="#75e3d3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#f0a08a">
+    <circle cx="1243" cy="153" r="4"/><circle cx="1243" cy="309" r="4"/>
+  </g>
+
+  <!-- Editorial title -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="92" y="105" fill="#79dfe3" font-size="18" font-weight="700" letter-spacing="4">FIELD GUIDE · ENGINEERING · AGENTS</text>
+    <text x="88" y="205" fill="#f6f3eb" font-size="62" font-weight="750" letter-spacing="-2">AI-assisted</text>
+    <text x="88" y="278" fill="#f6f3eb" font-size="62" font-weight="750" letter-spacing="-2">Software Development</text>
+    <rect x="92" y="316" width="76" height="4" rx="2" fill="#f29a83"/>
+    <text x="92" y="362" fill="#bdcada" font-size="21" font-weight="450">A practical, source-linked guide to building software with AI.</text>
+  </g>
+</svg>

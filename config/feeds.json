@@ -1,0 +1,59 @@
+[
+  {
+    "name": "GitHub Blog",
+    "url": "https://github.blog/feed/",
+    "topics": ["developer tools", "coding agents", "software engineering"]
+  },
+  {
+    "name": "Microsoft DevBlogs",
+    "url": "https://devblogs.microsoft.com/feed/",
+    "topics": ["developer tools", "AI", "software engineering"]
+  },
+  {
+    "name": "Hugging Face Blog",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "topics": ["models", "open source", "AI engineering"]
+  },
+  {
+    "name": "OpenCode releases",
+    "url": "https://github.com/anomalyco/opencode/releases.atom",
+    "topics": ["agent harness", "coding agents"],
+    "match_all": true,
+    "max_items": 1
+  },
+  {
+    "name": "OpenAI Codex CLI releases",
+    "url": "https://github.com/openai/codex/releases.atom",
+    "topics": ["agent harness", "coding agents"],
+    "match_all": true,
+    "max_items": 1
+  },
+  {
+    "name": "Gemini CLI releases",
+    "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+    "topics": ["agent harness", "coding agents"],
+    "match_all": true,
+    "max_items": 1
+  },
+  {
+    "name": "OpenHands releases",
+    "url": "https://github.com/All-Hands-AI/OpenHands/releases.atom",
+    "topics": ["agent harness", "coding agents"],
+    "match_all": true,
+    "max_items": 1
+  },
+  {
+    "name": "Goose releases",
+    "url": "https://github.com/block/goose/releases.atom",
+    "topics": ["agent harness", "coding agents"],
+    "match_all": true,
+    "max_items": 1
+  },
+  {
+    "name": "Aider releases",
+    "url": "https://github.com/Aider-AI/aider/releases.atom",
+    "topics": ["coding agents"],
+    "match_all": true,
+    "max_items": 1
+  }
+]
