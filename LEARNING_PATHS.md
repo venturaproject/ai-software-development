@@ -4,10 +4,11 @@
 
 1. Start with [Foundations](FOUNDATIONS.md) and the [decision guide](DECISION_GUIDE.md).
 2. Read [Coding agents](concepts/coding-agents.md).
-3. Set repository instructions and understand the [agent harness](concepts/agent-harness.md).
-4. Start with a bounded task and use [human review](concepts/human-in-the-loop.md).
-5. Add [AI-assisted testing](concepts/ai-assisted-testing.md) and measure the result.
-6. Review [failure modes](FAILURE_MODES.md) and [agent security](concepts/agent-security.md) before granting tools or data access.
+3. Use the [daily practices checklist](DAILY_AGENTIC_PRACTICES.md) to prepare and review a task.
+4. Set repository instructions and understand the [agent harness](concepts/agent-harness.md).
+5. Start with a bounded task and use [human review](concepts/human-in-the-loop.md).
+6. Add [AI-assisted testing](concepts/ai-assisted-testing.md) and measure the result.
+7. Review [failure modes](FAILURE_MODES.md) and [agent security](concepts/agent-security.md) before granting tools or data access.
 
 ## 2. Build an agentic feature
 

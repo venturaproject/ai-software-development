@@ -22,6 +22,7 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 - [Failure modes](FAILURE_MODES.md)
 - [Team adoption guide](TEAM_ADOPTION.md)
 - [Model and harness evaluation matrix](MODEL_HARNESS_MATRIX.md)
+- [Daily agentic development practices](DAILY_AGENTIC_PRACTICES.md)
 - [GitHub Discussions](https://github.com/venturaproject/ai-software-development/discussions)
 - [Technology radar](RADAR.md)
 - [Evaluation framework](EVALUATION.md)
