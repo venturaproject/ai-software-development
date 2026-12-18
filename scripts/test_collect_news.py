@@ -15,15 +15,17 @@ class PruneOldDraftsTests(unittest.TestCase):
     def test_removes_only_drafts_outside_the_15_day_window(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             daily_dir = Path(directory)
-            old_draft = daily_dir / "2026-12-03-draft.md"
-            oldest_kept = daily_dir / "2026-12-04-draft.md"
+            drafts_dir = daily_dir / "drafts"
+            drafts_dir.mkdir()
+            old_draft = drafts_dir / "2026-12-03.md"
+            oldest_kept = drafts_dir / "2026-12-04.md"
             editorial_note = daily_dir / "2026-12-01.md"
-            invalid_name = daily_dir / "not-a-date-draft.md"
-            invalid_date = daily_dir / "2026-99-99-draft.md"
+            invalid_name = drafts_dir / "not-a-date.md"
+            invalid_date = drafts_dir / "2026-99-99.md"
             for path in (old_draft, oldest_kept, editorial_note, invalid_name, invalid_date):
                 path.write_text("test", encoding="utf-8")
 
-            with patch.object(collect_news, "DAILY_DIR", daily_dir):
+            with patch.object(collect_news, "DAILY_DRAFT_DIR", drafts_dir):
                 removed = collect_news.prune_old_drafts(date(2026, 12, 18))
 
             self.assertEqual(removed, [old_draft])

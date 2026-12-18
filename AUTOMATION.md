@@ -13,7 +13,7 @@ A second workflow opens a weekly editorial issue on Monday at 09:00 UTC. It coll
 5. Review the generated pull request, verify claims against the linked primary sources, then edit and merge.
 
 GitHub scheduled jobs can be delayed, and schedules run from the default branch. The workflow creates at most one dated draft per day and skips an existing file.
-Each run also removes generated `daily/YYYY-MM-DD-draft.md` files outside the most recent 15 calendar days (including today). Those deletions are included in the review pull request and take effect when it is merged. Editorial daily notes (`daily/YYYY-MM-DD.md`) are never pruned.
+Each run also removes generated `daily/drafts/YYYY-MM-DD.md` files outside the most recent 15 calendar days (including today). Those deletions are included in the review pull request and take effect when it is merged. Editorial daily notes (`daily/YYYY-MM-DD.md`) are never pruned.
 
 ## Change sources
 

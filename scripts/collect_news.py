@@ -17,8 +17,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FEEDS_PATH = ROOT / "config" / "feeds.json"
 DAILY_DIR = ROOT / "daily"
+DAILY_DRAFT_DIR = DAILY_DIR / "drafts"
 DRAFT_RETENTION_DAYS = 15
-DAILY_DRAFT = re.compile(r"(\d{4}-\d{2}-\d{2})-draft\.md\Z")
+DAILY_DRAFT = re.compile(r"(\d{4}-\d{2}-\d{2})\.md\Z")
 KEYWORDS = re.compile(
     r"\b(ai|agent|artificial intelligence|copilot|llm|model|"
     r"software|developer|coding| MCP|open.?source|engineering)\b",
@@ -82,7 +83,7 @@ def prune_old_drafts(reference_date: date) -> list[Path]:
     """Delete only generated daily drafts outside the retention window."""
     cutoff = reference_date - timedelta(days=DRAFT_RETENTION_DAYS - 1)
     removed = []
-    for path in DAILY_DIR.glob("*-draft.md"):
+    for path in DAILY_DRAFT_DIR.glob("*.md"):
         match = DAILY_DRAFT.fullmatch(path.name)
         if not match:
             continue
@@ -103,7 +104,7 @@ def main() -> int:
     removed = prune_old_drafts(args.date)
     if removed:
         print(f"Removed {len(removed)} draft(s) outside the {DRAFT_RETENTION_DAYS}-day window.")
-    target = DAILY_DIR / f"{args.date.isoformat()}-draft.md"
+    target = DAILY_DRAFT_DIR / f"{args.date.isoformat()}.md"
     if target.exists():
         print(f"Draft already exists: {target.relative_to(ROOT)}")
         return 0
@@ -173,7 +174,7 @@ def main() -> int:
     lines.extend(["## Feed errors", ""] if errors else [])
     lines.extend(errors)
     lines.extend(["", "## Editorial summary", "", "_Complete after reviewing the primary sources._", ""])
-    DAILY_DIR.mkdir(parents=True, exist_ok=True)
+    DAILY_DRAFT_DIR.mkdir(parents=True, exist_ok=True)
     target.write_text("\n".join(lines), encoding="utf-8")
     print(f"Created {target.relative_to(ROOT)}")
     if errors:

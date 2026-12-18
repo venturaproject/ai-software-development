@@ -33,4 +33,4 @@ jobs:
             Automated RSS collection for editorial review.
 
             Verify source links, dates, claims, and relevance. This draft is not a verified news summary.
-          add-paths: daily/*-draft.md
+          add-paths: daily/drafts/*.md
