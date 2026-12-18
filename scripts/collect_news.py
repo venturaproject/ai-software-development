@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FEEDS_PATH = ROOT / "config" / "feeds.json"
 DAILY_DIR = ROOT / "daily"
+DRAFT_RETENTION_DAYS = 15
+DAILY_DRAFT = re.compile(r"(\d{4}-\d{2}-\d{2})-draft\.md\Z")
 KEYWORDS = re.compile(
     r"\b(ai|agent|artificial intelligence|copilot|llm|model|"
     r"software|developer|coding| MCP|open.?source|engineering)\b",
@@ -76,11 +78,32 @@ def published_at(value: str) -> datetime | None:
     return parsed.astimezone(timezone.utc)
 
 
+def prune_old_drafts(reference_date: date) -> list[Path]:
+    """Delete only generated daily drafts outside the retention window."""
+    cutoff = reference_date - timedelta(days=DRAFT_RETENTION_DAYS - 1)
+    removed = []
+    for path in DAILY_DIR.glob("*-draft.md"):
+        match = DAILY_DRAFT.fullmatch(path.name)
+        if not match:
+            continue
+        try:
+            draft_date = date.fromisoformat(match.group(1))
+        except ValueError:
+            continue
+        if draft_date < cutoff:
+            path.unlink()
+            removed.append(path)
+    return removed
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--date", default=date.today().isoformat())
+    parser.add_argument("--date", type=date.fromisoformat, default=date.today())
     args = parser.parse_args()
-    target = DAILY_DIR / f"{args.date}-draft.md"
+    removed = prune_old_drafts(args.date)
+    if removed:
+        print(f"Removed {len(removed)} draft(s) outside the {DRAFT_RETENTION_DAYS}-day window.")
+    target = DAILY_DIR / f"{args.date.isoformat()}-draft.md"
     if target.exists():
         print(f"Draft already exists: {target.relative_to(ROOT)}")
         return 0
