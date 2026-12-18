@@ -151,7 +151,8 @@ def main() -> int:
             break
 
     lines = [
-        f"# News collection draft — {args.date}", "",
+        f"# Daily brief — {args.date.isoformat()}", "",
+        "> **Status:** Automatically collected draft; editorial review required.",
         "> Automatically collected from configured feeds. This is not an editorial brief.",
         "> Verify publication dates, claims, relevance, and source links before editing/merging.", "",
         f"**Collected:** {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}  ",
