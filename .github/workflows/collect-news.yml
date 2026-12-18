@@ -23,7 +23,7 @@ jobs:
       - name: Collect feed items
         run: python scripts/collect_news.py
       - name: Create review pull request
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8.1.4
         with:
           branch: automation/daily-news
           delete-branch: true
