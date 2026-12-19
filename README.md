@@ -20,6 +20,7 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 - [Foundations and glossary](FOUNDATIONS.md)
 - [Decision guide: when to use AI](DECISION_GUIDE.md)
 - [Failure modes](FAILURE_MODES.md)
+- [Security and hardening for agentic systems](SECURITY_HARDENING.md)
 - [Team adoption guide](TEAM_ADOPTION.md)
 - [Model and harness evaluation matrix](MODEL_HARNESS_MATRIX.md)
 - [Daily agentic development practices](DAILY_AGENTIC_PRACTICES.md)

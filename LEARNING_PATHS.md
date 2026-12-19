@@ -8,7 +8,7 @@
 4. Set repository instructions and understand the [agent harness](concepts/agent-harness.md).
 5. Start with a bounded task and use [human review](concepts/human-in-the-loop.md).
 6. Add [AI-assisted testing](concepts/ai-assisted-testing.md) and measure the result.
-7. Review [failure modes](FAILURE_MODES.md) and [agent security](concepts/agent-security.md) before granting tools or data access.
+7. Apply the [security and hardening checklist](SECURITY_HARDENING.md), then review [failure modes](FAILURE_MODES.md) before granting tools or data access.
 
 ## 2. Build an agentic feature
 

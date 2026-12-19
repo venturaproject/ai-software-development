@@ -2,6 +2,8 @@
 
 Short, practical explanations of ideas that recur in AI-assisted software development. Each concept should link to primary documentation and note where terminology or implementations differ.
 
+For a practical cross-cutting baseline, see [Security and hardening for agentic systems](../SECURITY_HARDENING.md).
+
 ## Index
 
 - [Agent harness](agent-harness.md)
