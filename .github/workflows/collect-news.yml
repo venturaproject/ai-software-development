@@ -8,7 +8,10 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
+
+concurrency:
+  group: collect-daily-news
+  cancel-in-progress: false
 
 jobs:
   collect:
@@ -22,15 +25,19 @@ jobs:
           python-version: "3.x"
       - name: Collect feed items
         run: python scripts/collect_news.py
-      - name: Create review pull request
-        uses: peter-evans/create-pull-request@v8.1.4
-        with:
-          branch: automation/daily-news
-          delete-branch: true
-          commit-message: "docs: collect daily AI development news"
-          title: "News collection draft: ${{ github.run_id }}"
-          body: |
-            Automated RSS collection for editorial review.
-
-            Verify source links, dates, claims, and relevance. This draft is not a verified news summary.
-          add-paths: daily/drafts/*.md
+      - name: Validate collected content
+        run: |
+          python -m unittest discover -s scripts -p 'test_*.py'
+          python scripts/check_markdown_links.py
+          python -m json.tool config/feeds.json >/dev/null
+      - name: Publish daily collection
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- daily/drafts/
+          if git diff --cached --quiet; then
+            echo "No daily collection changes to publish."
+            exit 0
+          fi
+          git commit -m "docs: publish daily news collection"
+          git push origin HEAD:main

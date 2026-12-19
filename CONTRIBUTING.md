@@ -10,7 +10,7 @@ Pull requests run a local-link and feed-configuration check. The link check inte
 
 ## Automated collection
 
-The scheduled GitHub Actions workflow creates a reviewable RSS draft under `daily/`. See [`AUTOMATION.md`](AUTOMATION.md) for setup and limitations. It does not replace source verification or editorial review.
+The scheduled GitHub Actions workflow publishes a clearly labeled, unverified RSS collection under `daily/drafts/`. See [`AUTOMATION.md`](AUTOMATION.md) for setup and limitations. It does not replace source verification or editorial review.
 
 The weekly review workflow opens one editorial issue for the previous week's material. Follow [`EDITORIAL_PROCESS.md`](EDITORIAL_PROCESS.md) to verify, prioritize, and promote durable knowledge. GitHub Discussions is available for questions and topic proposals.
 

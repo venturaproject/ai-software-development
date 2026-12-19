@@ -1,6 +1,6 @@
 # Daily briefs and collection archive
 
-This folder contains dated editorial notes and, when reviewed/merged, RSS collection drafts.
+This folder contains dated editorial notes and automatically published RSS collection drafts.
 
 ## How to read this folder
 
@@ -9,4 +9,4 @@ This folder contains dated editorial notes and, when reviewed/merged, RSS collec
 - **Title convention:** all dated daily documents use `Daily brief — YYYY-MM-DD`. Drafts are separated from reviewed notes by their `drafts/` directory and status notice.
 - **Weekly roundups** are curated separately under [`weekly/`](../weekly/README.md).
 
-The collector opens pull requests; drafts are not part of the reviewed archive until reviewed and merged. See [automation setup](../AUTOMATION.md).
+The collector commits clearly labeled raw drafts to the repository. They are public for convenience but are not verified editorial summaries. See [automation setup](../AUTOMATION.md).

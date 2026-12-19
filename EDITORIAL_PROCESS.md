@@ -1,6 +1,6 @@
 # News-to-knowledge editorial process
 
-The daily collector is an **inbox**, not the publication. The weekly review turns a manageable number of signals into accurate, useful, durable material.
+The daily collector automatically publishes a raw, clearly labeled **inbox** of feed items. It is not a verified editorial brief. The weekly review turns a manageable number of signals into accurate, useful, durable material.
 
 ## Weekly cadence
 

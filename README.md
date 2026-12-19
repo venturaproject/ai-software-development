@@ -71,4 +71,4 @@ The project follows the full engineering system: models and inference; IDE and t
 
 This is a curated repository, not a live news feed. No claim should be assumed current just because it appears here; check the linked source and its date.
 
-The optional GitHub Actions workflow collects RSS items into a dated **draft**. It does not publish AI-generated claims or summaries; a person reviews and edits the draft before treating it as a brief.
+The GitHub Actions workflow automatically publishes a dated RSS **collection draft**. It does not publish AI-generated claims or summaries; items remain unverified until a person checks and edits them as an editorial brief.
