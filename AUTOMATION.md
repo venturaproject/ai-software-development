@@ -8,10 +8,10 @@ A second workflow opens a weekly editorial issue on Monday at 09:00 UTC. It coll
 
 1. Push this repository to GitHub.
 2. Ensure the default `GITHUB_TOKEN` has **Read and write permissions** under **Settings → Actions → General → Workflow permissions**.
-3. The workflow runs daily at 08:00 UTC and can also be started from **Actions → Collect AI development news → Run workflow**.
+3. The workflow runs at 08:17 and 12:17 UTC; the second run is a fallback if GitHub delays or misses the first. It can also be started from **Actions → Collect AI development news → Run workflow**.
 4. The daily collection is committed directly to `main`. Verify primary sources before treating any item as a confirmed editorial brief.
 
-GitHub scheduled jobs can be delayed, and schedules run from the default branch. The workflow creates at most one dated draft per day and skips an existing file. Runs are serialized to prevent a scheduled and manual run from racing.
+GitHub scheduled jobs can still be delayed or missed, and schedules run from the default branch. Two staggered runs improve the chance that one executes; the workflow creates at most one dated draft per day and skips an existing file. Runs are serialized to prevent scheduled and manual runs from racing.
 Each run also removes generated `daily/drafts/YYYY-MM-DD.md` files outside the most recent 15 calendar days (including today); those deletions are committed automatically. Editorial daily notes (`daily/YYYY-MM-DD.md`) are never pruned.
 
 ## Change sources
