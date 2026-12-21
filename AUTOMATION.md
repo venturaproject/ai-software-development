@@ -14,6 +14,20 @@ A second workflow opens a weekly editorial issue on Monday at 09:00 UTC. It coll
 GitHub scheduled jobs can still be delayed or missed, and schedules run from the default branch. Two staggered runs improve the chance that one executes; the workflow creates at most one dated draft per day and skips an existing file. Runs are serialized to prevent scheduled and manual runs from racing.
 Each run also removes generated `daily/drafts/YYYY-MM-DD.md` files outside the most recent 15 calendar days (including today); those deletions are committed automatically. Editorial daily notes (`daily/YYYY-MM-DD.md`) are never pruned.
 
+## Optional external trigger for reliability
+
+GitHub's built-in scheduler is best-effort. For an independent daily trigger, configure a cron-job.org HTTP job at `0 13 * * *` in UTC. It can dispatch the same workflow; if the daily file already exists, the workflow safely exits without publishing a duplicate.
+
+- **Method:** `POST`
+- **URL:** `https://api.github.com/repos/venturaproject/ai-software-development/actions/workflows/collect-news.yml/dispatches`
+- **Headers:**
+  - `Accept: application/vnd.github+json`
+  - `X-GitHub-Api-Version: 2022-11-28`
+  - `Content-Type: application/json`
+  - `Authorization: Bearer <fine-grained-token>`
+- **Body:** `{"ref":"main"}`
+- Create a fine-grained GitHub token restricted to this repository with **Actions: read and write** permission. Store it only in cron-job.org's protected request-header configuration, never in the URL or repository. A successful dispatch normally returns HTTP `204`.
+
 ## Change sources
 
 Edit [`config/feeds.json`](config/feeds.json). Keep the list focused and prefer first-party engineering blogs and release feeds. A feed outage is reported in the Action log; it should not silently be treated as proof that no news exists.
