@@ -14,6 +14,7 @@ The goal is to make this repository useful day to day—not to collect hype. Ent
 
 - [Daily briefs and collection archive](daily/README.md)
 - [Concepts](concepts/README.md)
+- [Agent design patterns](AGENT_DESIGN_PATTERNS.md)
 - [Case studies](case-studies/README.md)
 - [Editorial process](EDITORIAL_PROCESS.md)
 - [Weekly roundups](weekly/README.md)

@@ -3,6 +3,7 @@
 Short, practical explanations of ideas that recur in AI-assisted software development. Each concept should link to primary documentation and note where terminology or implementations differ.
 
 For a practical cross-cutting baseline, see [Security and hardening for agentic systems](../SECURITY_HARDENING.md).
+For a map of workflow, tool, evaluation, knowledge, people, and operations patterns, see the [agent design patterns index](../AGENT_DESIGN_PATTERNS.md).
 
 ## Index
 

@@ -27,3 +27,9 @@
 5. Scale only where evidence shows a net improvement.
 
 See [AI software factory](concepts/ai-software-factory.md) and the [radar](RADAR.md).
+
+## 4. Explore agent design patterns
+
+1. Use the [agent design patterns index](AGENT_DESIGN_PATTERNS.md) to map a problem to existing concepts.
+2. Start with the simplest suitable workflow and add retrieval, tools, parallel workers, or evaluators only when justified.
+3. Define evaluations and security boundaries before expanding autonomy.
